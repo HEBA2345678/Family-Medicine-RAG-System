@@ -1,5 +1,5 @@
 # Nile Family Medicine — demo clinic website
-
+https://family-medicine-rag-system.vercel.app/#assistant
 A demo Family Medicine clinic website with a doctor directory, appointment booking,
 and an AI medical assistant backed by a RAG pipeline over synthetic patient records.
 Runs entirely locally — **no paid API required**, thanks to [Ollama](https://ollama.com).
