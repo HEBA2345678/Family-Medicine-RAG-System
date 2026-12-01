@@ -1,0 +1,62 @@
+[
+  {
+    "id": "dr-sara-ahmed",
+    "name": "Dr. Sara Ahmed",
+    "initials": "SA",
+    "specialty": "Family Medicine",
+    "yearsExperience": 12,
+    "bio": "Dr. Ahmed focuses on whole-family primary care, from routine check-ups to long-term management of chronic conditions like hypertension and diabetes.",
+    "availableDays": ["Sunday", "Monday", "Tuesday", "Wednesday"],
+    "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30"]
+  },
+  {
+    "id": "dr-karim-fathy",
+    "name": "Dr. Karim Fathy",
+    "initials": "KF",
+    "specialty": "General Practice",
+    "yearsExperience": 8,
+    "bio": "Dr. Fathy sees patients of all ages for everyday health concerns, minor injuries, and preventive screenings, with a calm, thorough bedside manner.",
+    "availableDays": ["Monday", "Tuesday", "Wednesday", "Thursday"],
+    "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "13:00", "13:30", "14:00", "14:30"]
+  },
+  {
+    "id": "dr-laila-mansour",
+    "name": "Dr. Laila Mansour",
+    "initials": "LM",
+    "specialty": "Preventive Medicine",
+    "yearsExperience": 15,
+    "bio": "Dr. Mansour specializes in preventive screening, vaccination planning, and lifestyle counseling to help patients stay ahead of health risks.",
+    "availableDays": ["Sunday", "Tuesday", "Thursday"],
+    "slots": ["10:00", "10:30", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30", "16:00"]
+  },
+  {
+    "id": "dr-hana-farouk",
+    "name": "Dr. Hana Farouk",
+    "initials": "HF",
+    "specialty": "Women's Health",
+    "yearsExperience": 10,
+    "bio": "Dr. Farouk provides comprehensive women's health care, including routine gynecological visits, reproductive health, and menopause management.",
+    "availableDays": ["Monday", "Wednesday", "Thursday"],
+    "slots": ["09:00", "09:30", "10:00", "10:30", "13:30", "14:00", "14:30", "15:00"]
+  },
+  {
+    "id": "dr-tarek-nour",
+    "name": "Dr. Tarek Nour",
+    "initials": "TN",
+    "specialty": "Chronic Disease Management",
+    "yearsExperience": 18,
+    "bio": "Dr. Nour helps patients manage long-term conditions such as diabetes, cardiovascular disease, and dyslipidemia with coordinated, ongoing care plans.",
+    "availableDays": ["Sunday", "Monday", "Wednesday", "Thursday"],
+    "slots": ["09:00", "09:30", "10:00", "11:00", "11:30", "14:00", "14:30", "15:00", "15:30"]
+  },
+  {
+    "id": "dr-mona-said",
+    "name": "Dr. Mona Said",
+    "initials": "MS",
+    "specialty": "Pediatrics / Family Care",
+    "yearsExperience": 9,
+    "bio": "Dr. Said cares for children and families, covering well-child visits, vaccinations, and everyday pediatric concerns in a friendly, reassuring style.",
+    "availableDays": ["Sunday", "Tuesday", "Wednesday"],
+    "slots": ["09:30", "10:00", "10:30", "11:00", "13:00", "13:30", "14:00", "14:30", "15:00"]
+  }
+]
